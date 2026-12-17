@@ -3,6 +3,7 @@
 [![Python](https://img.shields.io/badge/python-%3E%3D3.10-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Dependencies](https://img.shields.io/badge/dependencies-none%20(stdlib%20only)-brightgreen.svg)](pyproject.toml)
+[![CI](https://github.com/Karanchhunchha/promptshield/actions/workflows/ci.yml/badge.svg)](https://github.com/Karanchhunchha/promptshield/actions/workflows/ci.yml)
 
 An **offline, stdlib-only LLM input/output firewall** for Python: heuristic
 prompt-injection detection, PII & secret redaction, and a JSON policy engine
