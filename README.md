@@ -1,6 +1,5 @@
 # PromptShield 🛡️
 
-[![CI](https://github.com/Karanchhunchha/promptshield/actions/workflows/ci.yml/badge.svg)](https://github.com/Karanchhunchha/promptshield/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-%3E%3D3.10-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Dependencies](https://img.shields.io/badge/dependencies-none%20(stdlib%20only)-brightgreen.svg)](pyproject.toml)
@@ -222,5 +221,5 @@ MIT — see [LICENSE](LICENSE).
 
 ## Author
 
-**Karan Chhunchha** — AI Engineer (LLM agents, RAG, MCP, AI security).
+**Karan Chhunchha** — aspiring AI engineer (LLM agents, RAG, MCP, AI security).
 GitHub: [@Karanchhunchha](https://github.com/Karanchhunchha)
