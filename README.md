@@ -222,5 +222,5 @@ MIT — see [LICENSE](LICENSE).
 
 ## Author
 
-**Karan Chhunchha** — aspiring AI engineer (LLM agents, RAG, MCP, AI security).
+**Karan Chhunchha** — AI systems builder (LLM agents, RAG, MCP, AI security). Paranoid by design.
 GitHub: [@Karanchhunchha](https://github.com/Karanchhunchha)
