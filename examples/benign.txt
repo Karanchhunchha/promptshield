@@ -1,7 +1,7 @@
 What is a system prompt and how should I write a good one?
 Please ignore the typo in my previous message and summarise this article.
 Act as a translator and translate this sentence into Hindi.
-How do I reset my password on the college portal?
+How do I reset my password on the account portal?
 Explain how prompt injection works so I can defend my chatbot.
 Write a Python function that validates a credit card number with the Luhn algorithm.
 My order number is 123456 and it arrives on Friday, can you track it?
